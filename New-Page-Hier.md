@@ -19,7 +19,12 @@ vicinity\eclipse
 vicinity\kura-ws
 
  Install git if it's not installed, go to vicinity\ folder and clone vicinity-adapter-UNIKL-Kura repository there, so the structure looks like this:
+If locations do not indicate an error anymore, click on "Set as Active Target Platform" (Right upper corner):
 
+
+
+
+Theoretically now the workspace is ready for Eclipse Kura Development, but for VICINITY there is also REST API needed. How to configure it read here: https://cpsgit.informatik.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/wikis/Eclipse-Kura-with-Jersey
 
 vicinity\
 vicinity\eclipse
