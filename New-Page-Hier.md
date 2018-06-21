@@ -5,7 +5,7 @@ win64.exe (64-bit, in my case Eclipse Oxygen).
 Everything starts here: http://eclipse.github.io/kura/dev/kura-setup.html.
 
 Below are my steps for quick environment setup.
-
+![](https://ibb.co/kFZ1H8)
 
  Download JDK from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html. Important - I've chosen version 1.8 because the same version was running on Raspbian. If on developer's machine there is JDK 1.9 and on Raspbian 1.8 - bundles will not be loaded!
  Download Eclipse IDE from https://www.eclipse.org/downloads/download.php?file=/oomph/epp/oxygen/R/eclipse-inst-win64.exe (64-bit, in my case Eclipse Oxygen).
