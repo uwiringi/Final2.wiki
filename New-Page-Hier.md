@@ -1,7 +1,7 @@
 win64.exe (64-bit, in my case Eclipse Oxygen).
  Download Kura Developer's Workspace from https://www.eclipse.org/kura/downloads.php. In my case it was user_workspace_archive_3.1.0.zip file.
 
-
+![](https://cpsgit.cs.uni-kl.de/VICINITY/vicinity-adapter-UNIKL-Kura/uploads/36d0cb386338945cd228dfb3c213a722/Capture2.PNG)
 Everything starts here: http://eclipse.github.io/kura/dev/kura-setup.html.
 
 Below are my steps for quick environment setup.
